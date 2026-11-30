@@ -50,3 +50,17 @@ Size bytes: 506728412
 SHA256: `682d8fa38564d7ba139f79cf130a62eb382749e124dcc866e62ce9c29d02b543`
 Parts folder: `releases/v4.1.5-exe`
 Note: Windows exe software, run SafeHaven.exe. In app updates still come from version.json.
+
+## v4.1.6
+
+Zip: `SafeHaven-v4.1.6-portable.zip`
+Size bytes: 365788625
+SHA256: `0320007a8535e06b4bcc4751b07f9db2fd74bfc89d1d48f44ecc6083c00457d1`
+Parts folder: `releases/v4.1.6`
+
+## v4.1.6 exe
+
+Zip: `SafeHaven-v4.1.6-portable-win64.zip`
+Size bytes: 493935143
+SHA256: `eef2dbea2a3013185658e2314cd9cd22f9f7a9ad5de34dc155fa760d92266c0a`
+Parts folder: `releases/v4.1.6-exe`

@@ -1,24 +1,23 @@
 {
-  "version": "4.1.5",
-  "zip": "SafeHaven-v4.1.5-portable.zip",
+  "version": "4.1.6",
+  "zip": "SafeHaven-v4.1.6-portable.zip",
   "parts": [
-    "https://raw.githubusercontent.com/MuzammilAhmed171/safehaven-updates/main/releases/v4.1.5/SafeHaven-v4.1.5-portable.zip.part00",
-    "https://raw.githubusercontent.com/MuzammilAhmed171/safehaven-updates/main/releases/v4.1.5/SafeHaven-v4.1.5-portable.zip.part01",
-    "https://raw.githubusercontent.com/MuzammilAhmed171/safehaven-updates/main/releases/v4.1.5/SafeHaven-v4.1.5-portable.zip.part02",
-    "https://raw.githubusercontent.com/MuzammilAhmed171/safehaven-updates/main/releases/v4.1.5/SafeHaven-v4.1.5-portable.zip.part03",
-    "https://raw.githubusercontent.com/MuzammilAhmed171/safehaven-updates/main/releases/v4.1.5/SafeHaven-v4.1.5-portable.zip.part04",
-    "https://raw.githubusercontent.com/MuzammilAhmed171/safehaven-updates/main/releases/v4.1.5/SafeHaven-v4.1.5-portable.zip.part05",
-    "https://raw.githubusercontent.com/MuzammilAhmed171/safehaven-updates/main/releases/v4.1.5/SafeHaven-v4.1.5-portable.zip.part06",
-    "https://raw.githubusercontent.com/MuzammilAhmed171/safehaven-updates/main/releases/v4.1.5/SafeHaven-v4.1.5-portable.zip.part07",
-    "https://raw.githubusercontent.com/MuzammilAhmed171/safehaven-updates/main/releases/v4.1.5/SafeHaven-v4.1.5-portable.zip.part08",
-    "https://raw.githubusercontent.com/MuzammilAhmed171/safehaven-updates/main/releases/v4.1.5/SafeHaven-v4.1.5-portable.zip.part09",
-    "https://raw.githubusercontent.com/MuzammilAhmed171/safehaven-updates/main/releases/v4.1.5/SafeHaven-v4.1.5-portable.zip.part10",
-    "https://raw.githubusercontent.com/MuzammilAhmed171/safehaven-updates/main/releases/v4.1.5/SafeHaven-v4.1.5-portable.zip.part11",
-    "https://raw.githubusercontent.com/MuzammilAhmed171/safehaven-updates/main/releases/v4.1.5/SafeHaven-v4.1.5-portable.zip.part12",
-    "https://raw.githubusercontent.com/MuzammilAhmed171/safehaven-updates/main/releases/v4.1.5/SafeHaven-v4.1.5-portable.zip.part13",
-    "https://raw.githubusercontent.com/MuzammilAhmed171/safehaven-updates/main/releases/v4.1.5/SafeHaven-v4.1.5-portable.zip.part14"
+    "https://raw.githubusercontent.com/MuzammilAhmed171/safehaven-updates/main/releases/v4.1.6/SafeHaven-v4.1.6-portable.zip.part00",
+    "https://raw.githubusercontent.com/MuzammilAhmed171/safehaven-updates/main/releases/v4.1.6/SafeHaven-v4.1.6-portable.zip.part01",
+    "https://raw.githubusercontent.com/MuzammilAhmed171/safehaven-updates/main/releases/v4.1.6/SafeHaven-v4.1.6-portable.zip.part02",
+    "https://raw.githubusercontent.com/MuzammilAhmed171/safehaven-updates/main/releases/v4.1.6/SafeHaven-v4.1.6-portable.zip.part03",
+    "https://raw.githubusercontent.com/MuzammilAhmed171/safehaven-updates/main/releases/v4.1.6/SafeHaven-v4.1.6-portable.zip.part04",
+    "https://raw.githubusercontent.com/MuzammilAhmed171/safehaven-updates/main/releases/v4.1.6/SafeHaven-v4.1.6-portable.zip.part05",
+    "https://raw.githubusercontent.com/MuzammilAhmed171/safehaven-updates/main/releases/v4.1.6/SafeHaven-v4.1.6-portable.zip.part06",
+    "https://raw.githubusercontent.com/MuzammilAhmed171/safehaven-updates/main/releases/v4.1.6/SafeHaven-v4.1.6-portable.zip.part07",
+    "https://raw.githubusercontent.com/MuzammilAhmed171/safehaven-updates/main/releases/v4.1.6/SafeHaven-v4.1.6-portable.zip.part08",
+    "https://raw.githubusercontent.com/MuzammilAhmed171/safehaven-updates/main/releases/v4.1.6/SafeHaven-v4.1.6-portable.zip.part09",
+    "https://raw.githubusercontent.com/MuzammilAhmed171/safehaven-updates/main/releases/v4.1.6/SafeHaven-v4.1.6-portable.zip.part10",
+    "https://raw.githubusercontent.com/MuzammilAhmed171/safehaven-updates/main/releases/v4.1.6/SafeHaven-v4.1.6-portable.zip.part11",
+    "https://raw.githubusercontent.com/MuzammilAhmed171/safehaven-updates/main/releases/v4.1.6/SafeHaven-v4.1.6-portable.zip.part12",
+    "https://raw.githubusercontent.com/MuzammilAhmed171/safehaven-updates/main/releases/v4.1.6/SafeHaven-v4.1.6-portable.zip.part13"
   ],
-  "sha256": "7d01c7bb5abd7f6404fd7b91a62b13c9b05d643d00cc2268e132b56edd8ade07",
-  "size": 378497611,
-  "notes": "SafeHaven 4.1.5: Analyze tab keeps image and video after tab changes, image result banner inside frame with weapon icons, separate image and video weapon confidence, live camera lag fix with per camera FPS, resolution and flicker control."
+  "sha256": "0320007a8535e06b4bcc4751b07f9db2fd74bfc89d1d48f44ecc6083c00457d1",
+  "size": 365788625,
+  "notes": "SafeHaven 4.1.6: separate confidence for live, video and image, alarm sounds with alarm confidence, organized Settings, live grid and fullscreen, faster moving weapon detection, exposure fix and low light smooth mode, FPS up to 120."
 }
