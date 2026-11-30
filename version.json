@@ -1,8 +1,26 @@
 {
   "version": "4.1.8",
   "zip": "SafeHaven-v4.1.8-portable.zip",
+  "parts": [
+    "https://raw.githubusercontent.com/MuzammilAhmed171/safehaven-updates/main/releases/v4.1.8/SafeHaven-v4.1.8-portable.zip.part00",
+    "https://raw.githubusercontent.com/MuzammilAhmed171/safehaven-updates/main/releases/v4.1.8/SafeHaven-v4.1.8-portable.zip.part01",
+    "https://raw.githubusercontent.com/MuzammilAhmed171/safehaven-updates/main/releases/v4.1.8/SafeHaven-v4.1.8-portable.zip.part02",
+    "https://raw.githubusercontent.com/MuzammilAhmed171/safehaven-updates/main/releases/v4.1.8/SafeHaven-v4.1.8-portable.zip.part03",
+    "https://raw.githubusercontent.com/MuzammilAhmed171/safehaven-updates/main/releases/v4.1.8/SafeHaven-v4.1.8-portable.zip.part04",
+    "https://raw.githubusercontent.com/MuzammilAhmed171/safehaven-updates/main/releases/v4.1.8/SafeHaven-v4.1.8-portable.zip.part05",
+    "https://raw.githubusercontent.com/MuzammilAhmed171/safehaven-updates/main/releases/v4.1.8/SafeHaven-v4.1.8-portable.zip.part06",
+    "https://raw.githubusercontent.com/MuzammilAhmed171/safehaven-updates/main/releases/v4.1.8/SafeHaven-v4.1.8-portable.zip.part07",
+    "https://raw.githubusercontent.com/MuzammilAhmed171/safehaven-updates/main/releases/v4.1.8/SafeHaven-v4.1.8-portable.zip.part08",
+    "https://raw.githubusercontent.com/MuzammilAhmed171/safehaven-updates/main/releases/v4.1.8/SafeHaven-v4.1.8-portable.zip.part09",
+    "https://raw.githubusercontent.com/MuzammilAhmed171/safehaven-updates/main/releases/v4.1.8/SafeHaven-v4.1.8-portable.zip.part10",
+    "https://raw.githubusercontent.com/MuzammilAhmed171/safehaven-updates/main/releases/v4.1.8/SafeHaven-v4.1.8-portable.zip.part11",
+    "https://raw.githubusercontent.com/MuzammilAhmed171/safehaven-updates/main/releases/v4.1.8/SafeHaven-v4.1.8-portable.zip.part12",
+    "https://raw.githubusercontent.com/MuzammilAhmed171/safehaven-updates/main/releases/v4.1.8/SafeHaven-v4.1.8-portable.zip.part13",
+    "https://raw.githubusercontent.com/MuzammilAhmed171/safehaven-updates/main/releases/v4.1.8/SafeHaven-v4.1.8-portable.zip.part14",
+    "https://raw.githubusercontent.com/MuzammilAhmed171/safehaven-updates/main/releases/v4.1.8/SafeHaven-v4.1.8-portable.zip.part15",
+    "https://raw.githubusercontent.com/MuzammilAhmed171/safehaven-updates/main/releases/v4.1.8/SafeHaven-v4.1.8-portable.zip.part16"
+  ],
   "sha256": "41337341761706eff31e761b4de1bd1eaf449b6e63cc239e12fc291b04cd763e",
   "size": 433355536,
-  "parts": 17,
-  "url": "https://github.com/MuzammilAhmed171/safehaven-updates/releases/tag/v4.1.8"
+  "notes": "SafeHaven 4.1.8: fast live detection, box follows moving weapon."
 }
