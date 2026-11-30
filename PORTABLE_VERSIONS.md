@@ -78,3 +78,9 @@ Zip: `SafeHaven-v4.1.7-portable-win64.zip`
 Size bytes: 493939572
 SHA256: `90490640734bcc8eed8dd9fa6c058abac5639c7607b34b65b66b045a520934cc`
 Parts folder: `releases/v4.1.7-exe`
+
+## v4.1.8
+
+Portable: SafeHaven-v4.1.8-portable.zip, 433355536 bytes, sha256 41337341761706eff31e761b4de1bd1eaf449b6e63cc239e12fc291b04cd763e, parts in releases/v4.1.8.
+
+Exe: SafeHaven-v4.1.8-portable-win64.zip, 561502083 bytes, sha256 b160d396ab3192c9361afc87c60cc543bf3cbef72bc3ca877a4596d2c492947b, parts in releases/v4.1.8-exe.
