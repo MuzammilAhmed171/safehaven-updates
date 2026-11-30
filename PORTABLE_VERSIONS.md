@@ -84,3 +84,9 @@ Parts folder: `releases/v4.1.7-exe`
 Portable: SafeHaven-v4.1.8-portable.zip, 433355536 bytes, sha256 41337341761706eff31e761b4de1bd1eaf449b6e63cc239e12fc291b04cd763e, parts in releases/v4.1.8.
 
 Exe: SafeHaven-v4.1.8-portable-win64.zip, 561502083 bytes, sha256 b160d396ab3192c9361afc87c60cc543bf3cbef72bc3ca877a4596d2c492947b, parts in releases/v4.1.8-exe.
+
+## v4.1.9
+
+Portable: SafeHaven-v4.1.9-portable.zip, 501311970 bytes, sha256 a1e7c30bad570d0cf61d6f3f6077865024a163a83022a7c23753bcc06da5e125, parts in releases/v4.1.9.
+
+Exe: SafeHaven-v4.1.9-portable-win64.zip, 629458879 bytes, sha256 b75b2c737a383b447319a7c4a62d51bccb75682b43677e4a65497388ab4581a3, parts in releases/v4.1.9-exe.
