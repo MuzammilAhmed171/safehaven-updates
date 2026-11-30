@@ -1,5 +1,5 @@
 {
-  "latest": "4.1.6",
+  "latest": "4.1.7",
   "versions": [
     {
       "version": "4.5",
@@ -65,6 +65,20 @@
       "size_bytes": 493935143,
       "sha256": "eef2dbea2a3013185658e2314cd9cd22f9f7a9ad5de34dc155fa760d92266c0a",
       "parts_path": "releases/v4.1.6-exe"
+    },
+    {
+      "version": "4.1.7",
+      "zip": "SafeHaven-v4.1.7-portable.zip",
+      "size_bytes": 365792931,
+      "sha256": "c7355b6ca697d753c48b2d54fddbe9f80bced32cfd1b59dc6fd68bf54809a5c3",
+      "parts_path": "releases/v4.1.7"
+    },
+    {
+      "version": "4.1.7-exe",
+      "zip": "SafeHaven-v4.1.7-portable-win64.zip",
+      "size_bytes": 493939572,
+      "sha256": "90490640734bcc8eed8dd9fa6c058abac5639c7607b34b65b66b045a520934cc",
+      "parts_path": "releases/v4.1.7-exe"
     }
   ]
 }
