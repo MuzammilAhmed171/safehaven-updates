@@ -14,6 +14,14 @@
       "size_bytes": 365772391,
       "sha256": "329e78a620367aa6309e0a22c0fba08b666989c8b88d19c209961264b813f3c4",
       "parts_path": "releases/v4.1.4"
+    },
+    {
+      "version": "4.1.4-exe",
+      "zip": "SafeHaven-v4.1.4-portable-win64.zip",
+      "size_bytes": 493903387,
+      "sha256": "a2bdc1bb58bd37613fd1123cc66ffecbe0f8353048008c8f7799e48a31127700",
+      "parts_path": "releases/v4.1.4-exe",
+      "kind": "windows exe"
     }
   ]
 }
