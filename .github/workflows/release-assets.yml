@@ -12,7 +12,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          cat releases/v4.1.10-exe/SafeHaven-v4.1.10-portable-win64.zip.part* > SafeHaven-v4.1.10-portable-win64.zip
-          gh release upload v4.1.10-exe SafeHaven-v4.1.10-portable-win64.zip --clobber
-          cat releases/v4.1.10/SafeHaven-v4.1.10-portable.zip.part* > SafeHaven-v4.1.10-portable.zip
-          gh release upload v4.1.10 SafeHaven-v4.1.10-portable.zip --clobber
+          cat releases/v4.2.2-exe/SafeHaven-v4.2.2-portable-win64.zip.part* > SafeHaven-v4.2.2-portable-win64.zip
+          gh release upload v4.2.2-exe SafeHaven-v4.2.2-portable-win64.zip --clobber
+          cat releases/v4.2.2/SafeHaven-v4.2.2-portable.zip.part* > SafeHaven-v4.2.2-portable.zip
+          gh release upload v4.2.2 SafeHaven-v4.2.2-portable.zip --clobber
